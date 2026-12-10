@@ -57,12 +57,12 @@ brew trust --cask dockspark/tap/dockspark && \
 
 ### 手動下載
 
-1. 開啟[DockSpark 0.5.1 發佈頁面](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.1)。
-2. 下載 `DockSpark-0.5.1.dmg`。請勿下載 GitHub 自動產生的原始碼壓縮檔。
+1. 開啟[DockSpark 0.5.2 發佈頁面](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.2)。
+2. 下載 `DockSpark-0.5.2.dmg`。請勿下載 GitHub 自動產生的原始碼壓縮檔。
 3. 開啟磁碟映像檔，將 `DockSpark.app` 拖入「應用程式」檔案夾。
 4. 啟動 DockSpark，並授予所要求的 macOS 權限。
 
-也可以下載 `DockSpark-0.5.1.zip` 手動安裝。
+也可以下載 `DockSpark-0.5.2.zip` 手動安裝。
 
 DockSpark 已使用 Developer ID 憑證簽署，並通過 Apple 公證。
 
@@ -85,7 +85,7 @@ DockSpark 僅要求切換設定檔所需的系統權限：
 
 ## AI 助理技能
 
-[DockSpark 技能](skills/dockspark/SKILL.md)可協助 AI 助理介紹 DockSpark 的用途與適用情境、引導安裝與日常使用、尋找官方文件，以及排解常見問題。技能版本 **0.5.1** 與 App 版本保持一致；隨附指南已對照 DockSpark 0.5.1 檢查。助理會使用你的語言回答。
+[DockSpark 技能](skills/dockspark/SKILL.md)可協助 AI 助理介紹 DockSpark 的用途與適用情境、引導安裝與日常使用、尋找官方文件，以及排解常見問題。技能版本 **0.5.2** 與 App 版本保持一致；隨附指南已對照 DockSpark 0.5.2 檢查。助理會使用你的語言回答。
 
 透過 [Skills CLI](https://github.com/vercel-labs/skills) 安裝（需要 Node.js；目前環境需求請參閱其文件）：
 
@@ -113,26 +113,26 @@ npx skills add . --skill dockspark
 
 ![DockSpark 設定檔管理視窗](Assets/img_dockspark.jpg)
 
-> 截圖展示 DockSpark 的介面。0.5.1 版本支援從 Dock 切換 Safari、Firefox、Chrome，以及上表所列其他 Chromium 核心瀏覽器的設定檔。
+> 截圖展示 DockSpark 的介面。0.5.2 版本支援從 Dock 切換 Safari、Firefox、Chrome，以及上表所列其他 Chromium 核心瀏覽器的設定檔。
 
 ## 更新
 
 DockSpark 使用 Sparkle 提供 App 內更新。你也可以從[發佈頁面](https://github.com/DockSpark/DockSpark/releases)手動下載版本。
-本次變更請參閱 [0.5.1 版本說明](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.1)。
+本次變更請參閱 [0.5.2 版本說明](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.2)。
 
 ## 發佈檔案完整性
 
 SHA-256 校驗值如下：
 
 ```text
-DockSpark-0.5.1.dmg  b2075ea0053380903384d270a2d384dd3f31dbf4650c446d65a0e6c91058a493
-DockSpark-0.5.1.zip  60f67196635c79dcbb326292fe646a84c232341e5d61107289398e434b45ca1c
+DockSpark-0.5.2.dmg  4aa1477bdeface7db40feb82ed6c27e35e946bfb24a162f329d4d2abe56eb3a1
+DockSpark-0.5.2.zip  96d28eca8d794744e35dc95fdd05b799b6c5d50282431c928f8ac662133f6c02
 ```
 
 下載後可執行以下指令驗證：
 
 ```sh
-shasum -a 256 DockSpark-0.5.1.dmg DockSpark-0.5.1.zip
+shasum -a 256 DockSpark-0.5.2.dmg DockSpark-0.5.2.zip
 ```
 
 ## 意見回饋

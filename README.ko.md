@@ -57,12 +57,12 @@ brew trust --cask dockspark/tap/dockspark && \
 
 ### 직접 다운로드
 
-1. [DockSpark 0.5.1 릴리스](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.1)를 엽니다.
-2. `DockSpark-0.5.1.dmg`를 다운로드합니다. GitHub에서 자동 생성한 소스 코드 압축 파일은 다운로드하지 마세요.
+1. [DockSpark 0.5.2 릴리스](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.2)를 엽니다.
+2. `DockSpark-0.5.2.dmg`를 다운로드합니다. GitHub에서 자동 생성한 소스 코드 압축 파일은 다운로드하지 마세요.
 3. 디스크 이미지를 열고 `DockSpark.app`을 응용 프로그램 폴더로 드래그합니다.
 4. DockSpark를 실행하고 요청하는 macOS 권한을 허용합니다.
 
-수동 설치용 `DockSpark-0.5.1.zip` 파일도 제공됩니다.
+수동 설치용 `DockSpark-0.5.2.zip` 파일도 제공됩니다.
 
 DockSpark는 Developer ID 인증서로 서명되었으며 Apple의 공증을 받았습니다.
 
@@ -85,7 +85,7 @@ DockSpark는 프로필 전환에 필요한 시스템 권한만 요청합니다.
 
 ## AI 어시스턴트 스킬
 
-[DockSpark 스킬](skills/dockspark/SKILL.md)은 AI 어시스턴트가 DockSpark의 기능과 활용 상황을 설명하고, 설치 및 일상적인 사용을 안내하고, 공식 문서를 찾고, 일반적인 문제를 해결하도록 돕습니다. 스킬 버전 **0.5.1**은 앱 버전에 맞춰 관리되며, 포함된 안내는 DockSpark 0.5.1을 기준으로 검토되었습니다. 어시스턴트는 사용자의 언어로 답변합니다.
+[DockSpark 스킬](skills/dockspark/SKILL.md)은 AI 어시스턴트가 DockSpark의 기능과 활용 상황을 설명하고, 설치 및 일상적인 사용을 안내하고, 공식 문서를 찾고, 일반적인 문제를 해결하도록 돕습니다. 스킬 버전 **0.5.2**은 앱 버전에 맞춰 관리되며, 포함된 안내는 DockSpark 0.5.2을 기준으로 검토되었습니다. 어시스턴트는 사용자의 언어로 답변합니다.
 
 [Skills CLI](https://github.com/vercel-labs/skills)로 설치합니다(Node.js가 필요하며, 현재 요구 사항은 CLI 문서를 참고하세요).
 
@@ -113,26 +113,26 @@ npx skills add . --skill dockspark
 
 ![DockSpark 프로필 관리 창](Assets/img_dockspark.jpg)
 
-> DockSpark 인터페이스를 보여 주는 스크린샷입니다. 버전 0.5.1은 Safari, Firefox, Chrome 및 위 표에 나열된 다른 Chromium 기반 브라우저의 Dock 프로필 전환을 지원합니다.
+> DockSpark 인터페이스를 보여 주는 스크린샷입니다. 버전 0.5.2은 Safari, Firefox, Chrome 및 위 표에 나열된 다른 Chromium 기반 브라우저의 Dock 프로필 전환을 지원합니다.
 
 ## 업데이트
 
 DockSpark는 Sparkle을 사용하여 앱 내 업데이트를 제공합니다. [릴리스 페이지](https://github.com/DockSpark/DockSpark/releases)에서 직접 다운로드할 수도 있습니다.
-변경 사항은 [0.5.1 릴리스 노트](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.1)에서 확인할 수 있습니다.
+변경 사항은 [0.5.2 릴리스 노트](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.2)에서 확인할 수 있습니다.
 
 ## 릴리스 파일 무결성
 
 SHA-256 체크섬은 다음과 같습니다.
 
 ```text
-DockSpark-0.5.1.dmg  b2075ea0053380903384d270a2d384dd3f31dbf4650c446d65a0e6c91058a493
-DockSpark-0.5.1.zip  60f67196635c79dcbb326292fe646a84c232341e5d61107289398e434b45ca1c
+DockSpark-0.5.2.dmg  4aa1477bdeface7db40feb82ed6c27e35e946bfb24a162f329d4d2abe56eb3a1
+DockSpark-0.5.2.zip  96d28eca8d794744e35dc95fdd05b799b6c5d50282431c928f8ac662133f6c02
 ```
 
 다운로드 후 다음 명령으로 확인하세요.
 
 ```sh
-shasum -a 256 DockSpark-0.5.1.dmg DockSpark-0.5.1.zip
+shasum -a 256 DockSpark-0.5.2.dmg DockSpark-0.5.2.zip
 ```
 
 ## 피드백

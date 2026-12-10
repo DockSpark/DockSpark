@@ -57,12 +57,12 @@ brew trust --cask dockspark/tap/dockspark && \
 
 ### Descarga manual
 
-1. Abre la [versión 0.5.1 de DockSpark](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.1).
-2. Descarga `DockSpark-0.5.1.dmg`. No descargues los archivos de código fuente que GitHub genera automáticamente.
+1. Abre la [versión 0.5.2 de DockSpark](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.2).
+2. Descarga `DockSpark-0.5.2.dmg`. No descargues los archivos de código fuente que GitHub genera automáticamente.
 3. Abre la imagen de disco y arrastra `DockSpark.app` a la carpeta Aplicaciones.
 4. Inicia DockSpark y concede los permisos de macOS solicitados.
 
-El archivo `DockSpark-0.5.1.zip` también está disponible para la instalación manual.
+El archivo `DockSpark-0.5.2.zip` también está disponible para la instalación manual.
 
 DockSpark está firmado con un certificado Developer ID y notarizado por Apple.
 
@@ -85,7 +85,7 @@ Puedes revisar o revocar estos permisos en cualquier momento en **Ajustes del Si
 
 ## Skill para asistentes de IA
 
-El [skill de DockSpark](skills/dockspark/SKILL.md) ayuda a los asistentes de IA a explicar qué hace DockSpark y cuándo resulta útil, guiar la instalación y el uso diario, encontrar documentación oficial y resolver problemas habituales. La versión **0.5.1** del skill sigue la versión de la app; las guías incluidas se han revisado para DockSpark 0.5.1. El asistente responde en tu idioma.
+El [skill de DockSpark](skills/dockspark/SKILL.md) ayuda a los asistentes de IA a explicar qué hace DockSpark y cuándo resulta útil, guiar la instalación y el uso diario, encontrar documentación oficial y resolver problemas habituales. La versión **0.5.2** del skill sigue la versión de la app; las guías incluidas se han revisado para DockSpark 0.5.2. El asistente responde en tu idioma.
 
 Instálalo con [Skills CLI](https://github.com/vercel-labs/skills) (requiere Node.js; consulta su documentación para conocer los requisitos actuales):
 
@@ -113,26 +113,26 @@ Puedes hacer las mismas preguntas en inglés o en otro idioma. El skill ofrece o
 
 ![Ventana de gestión de perfiles de DockSpark](Assets/img_dockspark.jpg)
 
-> La captura muestra la interfaz de DockSpark. La versión 0.5.1 permite cambiar de perfil desde el Dock en Safari, Firefox, Chrome y los demás navegadores basados en Chromium de la tabla anterior.
+> La captura muestra la interfaz de DockSpark. La versión 0.5.2 permite cambiar de perfil desde el Dock en Safari, Firefox, Chrome y los demás navegadores basados en Chromium de la tabla anterior.
 
 ## Actualizaciones
 
 DockSpark utiliza Sparkle para las actualizaciones dentro de la app. También puedes descargar versiones manualmente desde la [página de lanzamientos](https://github.com/DockSpark/DockSpark/releases).
-Consulta los cambios en las [notas de la versión 0.5.1](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.1).
+Consulta los cambios en las [notas de la versión 0.5.2](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.2).
 
 ## Integridad de los archivos publicados
 
 Las sumas de comprobación SHA-256 son:
 
 ```text
-DockSpark-0.5.1.dmg  b2075ea0053380903384d270a2d384dd3f31dbf4650c446d65a0e6c91058a493
-DockSpark-0.5.1.zip  60f67196635c79dcbb326292fe646a84c232341e5d61107289398e434b45ca1c
+DockSpark-0.5.2.dmg  4aa1477bdeface7db40feb82ed6c27e35e946bfb24a162f329d4d2abe56eb3a1
+DockSpark-0.5.2.zip  96d28eca8d794744e35dc95fdd05b799b6c5d50282431c928f8ac662133f6c02
 ```
 
 Compruébalas después de la descarga:
 
 ```sh
-shasum -a 256 DockSpark-0.5.1.dmg DockSpark-0.5.1.zip
+shasum -a 256 DockSpark-0.5.2.dmg DockSpark-0.5.2.zip
 ```
 
 ## Comentarios

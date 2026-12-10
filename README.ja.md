@@ -57,12 +57,12 @@ brew trust --cask dockspark/tap/dockspark && \
 
 ### 手動ダウンロード
 
-1. [DockSpark 0.5.1 のリリース](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.1)を開きます。
-2. `DockSpark-0.5.1.dmg` をダウンロードします。GitHub が自動生成したソースコードのアーカイブはダウンロードしないでください。
+1. [DockSpark 0.5.2 のリリース](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.2)を開きます。
+2. `DockSpark-0.5.2.dmg` をダウンロードします。GitHub が自動生成したソースコードのアーカイブはダウンロードしないでください。
 3. ディスクイメージを開き、`DockSpark.app` を「アプリケーション」フォルダにドラッグします。
 4. DockSpark を起動し、要求された macOS の権限を許可します。
 
-手動インストール用に `DockSpark-0.5.1.zip` も用意されています。
+手動インストール用に `DockSpark-0.5.2.zip` も用意されています。
 
 DockSpark は Developer ID 証明書で署名されており、Apple の公証を受けています。
 
@@ -85,7 +85,7 @@ DockSpark は、プロファイルの切り替えに必要なシステム権限�
 
 ## AI アシスタント用スキル
 
-[DockSpark スキル](skills/dockspark/SKILL.md)は、AI アシスタントが DockSpark の用途や活用場面を説明し、インストールや日常的な使い方を案内し、公式ドキュメントを探し、よくある問題を解決するのに役立ちます。スキルのバージョン **0.5.1** はアプリのバージョンに対応しており、同梱のガイドは DockSpark 0.5.1 に基づいて確認済みです。アシスタントはあなたの言語で回答します。
+[DockSpark スキル](skills/dockspark/SKILL.md)は、AI アシスタントが DockSpark の用途や活用場面を説明し、インストールや日常的な使い方を案内し、公式ドキュメントを探し、よくある問題を解決するのに役立ちます。スキルのバージョン **0.5.2** はアプリのバージョンに対応しており、同梱のガイドは DockSpark 0.5.2 に基づいて確認済みです。アシスタントはあなたの言語で回答します。
 
 [Skills CLI](https://github.com/vercel-labs/skills) でインストールします（Node.js が必要です。現在の動作要件は CLI のドキュメントをご覧ください）。
 
@@ -113,26 +113,26 @@ npx skills add . --skill dockspark
 
 ![DockSpark のプロファイル管理ウインドウ](Assets/img_dockspark.jpg)
 
-> DockSpark のインターフェースを示すスクリーンショットです。バージョン 0.5.1 は、Safari、Firefox、Chrome、および上表に記載されたその他の Chromium ベースのブラウザで、Dock からのプロファイル切り替えに対応しています。
+> DockSpark のインターフェースを示すスクリーンショットです。バージョン 0.5.2 は、Safari、Firefox、Chrome、および上表に記載されたその他の Chromium ベースのブラウザで、Dock からのプロファイル切り替えに対応しています。
 
 ## アップデート
 
 DockSpark は Sparkle を使ってアプリ内アップデートを提供します。[リリースページ](https://github.com/DockSpark/DockSpark/releases)から手動でダウンロードすることもできます。
-変更点は [0.5.1 のリリースノート](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.1) をご覧ください。
+変更点は [0.5.2 のリリースノート](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.2) をご覧ください。
 
 ## リリースファイルの整合性
 
 SHA-256 チェックサムは次のとおりです。
 
 ```text
-DockSpark-0.5.1.dmg  b2075ea0053380903384d270a2d384dd3f31dbf4650c446d65a0e6c91058a493
-DockSpark-0.5.1.zip  60f67196635c79dcbb326292fe646a84c232341e5d61107289398e434b45ca1c
+DockSpark-0.5.2.dmg  4aa1477bdeface7db40feb82ed6c27e35e946bfb24a162f329d4d2abe56eb3a1
+DockSpark-0.5.2.zip  96d28eca8d794744e35dc95fdd05b799b6c5d50282431c928f8ac662133f6c02
 ```
 
 ダウンロード後、次のコマンドで確認できます。
 
 ```sh
-shasum -a 256 DockSpark-0.5.1.dmg DockSpark-0.5.1.zip
+shasum -a 256 DockSpark-0.5.2.dmg DockSpark-0.5.2.zip
 ```
 
 ## フィードバック

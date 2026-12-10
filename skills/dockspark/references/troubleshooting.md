@@ -1,6 +1,6 @@
 # DockSpark troubleshooting
 
-Baseline: DockSpark 0.5.1, reviewed 2026-11-08. Find authoritative sources in
+Baseline: DockSpark 0.5.2, reviewed 2026-12-10. Find authoritative sources in
 [SKILL.md](../SKILL.md); see [Usage](usage.md) for setup and permission details.
 
 ## Start with the symptom
@@ -25,10 +25,11 @@ checks do not resolve it, collect a report rather than repeating resets.
 3. Check DockSpark's Accessibility permission in System Settings > Privacy &
    Security. After enabling it, reopen DockSpark and hover again.
 4. With auto-hide, reveal the Dock fully before hovering. On older releases,
-   update and retry if the panel appears slowly, closes too soon, or lingers
-   after the pointer moves away. 0.5.1 improved hover and dismissal for bottom,
-   left, and right Docks. For persistent issues, record Dock/display layout and
-   any Dock utilities.
+   update and retry if the panel appears slowly, closes too soon, lingers
+   after the pointer moves away, or sits in the wrong place. 0.5.1 improved
+   hover and dismissal for bottom, left, and right Docks. 0.5.2 improves the
+   panel's position beside the Dock icon. For persistent issues, record
+   Dock/display layout and any Dock utilities.
 
 If the panel appears but clicking an entry fails, inspect any macOS Automation
 prompt or the browser-specific permission under Privacy & Security, then retry
@@ -59,14 +60,17 @@ For Chrome, open the intended profile directly in Chrome and visit
 directory configured/detected by DockSpark. `Work` is a display label, while
 `Default` or `Profile 1` can be the actual directory. Refresh discovery and
 correct the mapping before testing again. Do not infer a directory from the
-label or rename a browser folder to match it. Check equivalent official
-browser information for other Chromium browsers instead of assuming all use
-Chrome's internal URL.
+label or rename a browser folder to match it. If an older Chromium profile
+folder opens the wrong identity or is left out of the Free profile limit,
+update to 0.5.2 and compare the configured directory with the detected folder
+again. Check equivalent official browser information for other Chromium
+browsers instead of assuming all use Chrome's internal URL.
 
 For Safari, compare the order of named entries with Safari's Profiles menu.
 If switching fails only while Safari is starting, update from older versions
 and compare with a retry after Safari is fully open. 0.5.1 improves cold-start
 switching and reports timeouts separately from denied Automation access.
+0.5.2 further improves Safari profile switching.
 Check the Safari and System Events entries under **Privacy & Security >
 Automation** when DockSpark reports denied access. Include the exact error and
 whether Safari was already running if the issue persists.
@@ -79,6 +83,8 @@ the field and check that the value matches an actual profile directory.
 
 - Check the relevant permission on the Applications copy of DockSpark and
   reopen it after changes. Tell the user which capability needs that permission.
+- If the gear button does nothing or the settings window is blank, update to
+  0.5.2 and open Settings again.
 - For update failures, record the installed version and exact message, then
   check the official release page and app update action. A manual official app
   asset is an alternative if the updater remains unavailable.
@@ -93,6 +99,7 @@ the field and check that the value matches an actual profile directory.
 
 Check whether the behavior is a Free limit or an activation error. Free allows
 one enabled browser and three named profiles; private entries are excluded.
+On 0.5.2, older Chromium profile folders count toward that named-profile limit.
 Existing over-limit entries remain configured. Disabling another item or
 activating Pro can restore availability without deleting profiles.
 
@@ -112,8 +119,9 @@ needed.
   substantially.
 - A connection failure leaves a verified Pro license usable through its
   signed validity and offline grace periods. On 0.5.1, DockSpark retries a
-  pending refresh when connectivity returns. If the warning persists, capture
-  the exact message. Use **Recover License** if you need to retrieve your key.
+  pending refresh when connectivity returns. 0.5.2 improves that recovery
+  after reconnecting. If the warning persists, capture the exact message.
+  Use **Recover License** if you need to retrieve your key.
 
 ## Escalate unresolved problems
 

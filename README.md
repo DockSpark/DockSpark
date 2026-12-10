@@ -63,13 +63,13 @@ brew trust --cask dockspark/tap/dockspark && \
 
 ### Manual download
 
-1. Open the [DockSpark 0.5.1 release](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.1).
-2. Download `DockSpark-0.5.1.dmg`. Do not download GitHub's automatically
+1. Open the [DockSpark 0.5.2 release](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.2).
+2. Download `DockSpark-0.5.2.dmg`. Do not download GitHub's automatically
    generated source code archives.
 3. Open the disk image and drag `DockSpark.app` to the Applications folder.
 4. Launch DockSpark and grant the requested macOS permissions.
 
-The `DockSpark-0.5.1.zip` asset is also available for manual installation.
+The `DockSpark-0.5.2.zip` asset is also available for manual installation.
 
 DockSpark is signed with a Developer ID certificate and notarized by Apple.
 
@@ -98,8 +98,8 @@ Privacy & Security**.
 The [DockSpark skill](skills/dockspark/SKILL.md) helps an AI assistant explain
 what DockSpark does and when it is useful, guide installation and everyday
 use, find official documentation, and troubleshoot common problems.
-Skill version **0.5.1** follows the App version; its bundled guidance was
-reviewed against DockSpark 0.5.1. The assistant answers in your language.
+Skill version **0.5.2** follows the App version; its bundled guidance was
+reviewed against DockSpark 0.5.2. The assistant answers in your language.
 
 Install it with the [Skills CLI](https://github.com/vercel-labs/skills)
 (requires Node.js; see its documentation for current requirements):
@@ -139,7 +139,7 @@ version and reviewed baseline together.
 
 ![DockSpark profile management window](Assets/img_dockspark.jpg)
 
-> The screenshot previews the DockSpark interface. Version 0.5.1 supports Dock
+> The screenshot previews the DockSpark interface. Version 0.5.2 supports Dock
 > profile switching for Safari, Firefox, Chrome, and other Chromium-based
 > browsers listed above.
 
@@ -149,21 +149,21 @@ DockSpark uses Sparkle for in-app updates. You can also download releases
 manually from the [Releases](https://github.com/DockSpark/DockSpark/releases)
 page.
 
-See the [0.5.1 release notes](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.1) for what changed.
+See the [0.5.2 release notes](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.2) for what changed.
 
 ## Release integrity
 
 The SHA-256 checksums are:
 
 ```text
-DockSpark-0.5.1.dmg  b2075ea0053380903384d270a2d384dd3f31dbf4650c446d65a0e6c91058a493
-DockSpark-0.5.1.zip  60f67196635c79dcbb326292fe646a84c232341e5d61107289398e434b45ca1c
+DockSpark-0.5.2.dmg  4aa1477bdeface7db40feb82ed6c27e35e946bfb24a162f329d4d2abe56eb3a1
+DockSpark-0.5.2.zip  96d28eca8d794744e35dc95fdd05b799b6c5d50282431c928f8ac662133f6c02
 ```
 
 Verify it after downloading:
 
 ```sh
-shasum -a 256 DockSpark-0.5.1.dmg DockSpark-0.5.1.zip
+shasum -a 256 DockSpark-0.5.2.dmg DockSpark-0.5.2.zip
 ```
 
 ## Feedback

@@ -1,6 +1,6 @@
 # DockSpark usage
 
-Baseline: DockSpark 0.5.1, reviewed 2026-11-08. Use the official source table in
+Baseline: DockSpark 0.5.2, reviewed 2026-12-10. Use the official source table in
 [SKILL.md](../SKILL.md) to check later releases or exact UI instructions.
 
 ## Requirements and browsers
@@ -28,13 +28,13 @@ For manual installation, open the official latest release, choose the
 Applications. Launch that installed copy. A versioned ZIP app asset is also
 available. GitHub's generated source archives are not installable app packages.
 
-The [0.5.1 release](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.1)
-is build `20261107.1`. The app and DMG are Developer ID signed and Apple
+The [0.5.2 release](https://github.com/DockSpark/DockSpark/releases/tag/v0.5.2)
+is build `20261210.1`. The app and DMG are Developer ID signed and Apple
 notarized. Compare a download's SHA-256 with the checksum for its exact version
 and filename on the release page.
 
 Use **Check for Updates…** in the app, or download the desired release
-manually. DockSpark uses Sparkle for in-app updates. The 0.5.1 in-app release
+manually. DockSpark uses Sparkle for in-app updates. The 0.5.2 in-app release
 notes are available in Simplified Chinese and English. Other app languages
 show the English notes for this release.
 
@@ -62,10 +62,11 @@ reopen DockSpark and retry; refresh profiles for discovery problems.
    label: a profile called `Work` can live in `Profile 1`. Use the detected
    directory, not a guessed sequence. In Chrome, `chrome://version` in the
    intended profile shows its Profile Path; the final directory identifies it.
-4. Customize the display name and color as needed. In 0.5.1, changes to the
-   name and manually entered Chromium directory are validated and saved when
-   you submit the field or move focus away. Turn on **Show in Dock** for each
-   named profile you want in the hover menu.
+4. Customize the display name and color as needed. Changes to the name and
+   manually entered Chromium directory are validated and saved when you submit
+   the field or move focus away. In 0.5.2, those text fields support undo,
+   redo, and the standard text-editing shortcuts. Turn on **Show in Dock** for
+   each named profile you want in the hover menu.
 5. Keep that browser's icon in the Dock, hover over it, move into the panel,
    and select the profile. Confirm the intended browser identity opens.
 
@@ -79,7 +80,8 @@ Hidden named entries still occupy a shortcut position. The Private entry uses
 its own shortcut. For Firefox, bind each named entry to a profile from the
 detected list. Discovery reads Profile Group metadata or `profiles.ini`.
 Chromium also supports entering the real profile directory manually when
-discovery is unavailable.
+discovery is unavailable. In 0.5.2, binding uses that real folder, including
+older profile folders.
 
 Choose the panel's **Private Browsing** or **Incognito** entry for a private
 window. These entries do not count as named profiles for Free limits. Do not
@@ -90,17 +92,20 @@ describe private browsing as anonymity or as another saved account profile.
 - Bottom, left, and right Dock layouts are supported, including auto-hide in
   typical setups. Unusual display arrangements or Dock utilities can affect
   positioning.
-- Move from the browser icon toward the panel. In 0.5.1, hover response and
-  dismissal work more reliably across Dock positions. The panel dismisses
-  after the pointer leaves the icon and panel. Press Esc or Command-W to
-  close it immediately.
+- Move from the browser icon toward the panel. Hover response and dismissal
+  work across Dock positions, and 0.5.2 improves where the panel is placed
+  beside the icon. The panel dismisses after the pointer leaves the icon and
+  panel. Press Esc or Command-W to close it immediately.
 - Closing the main window leaves DockSpark running for hover access. Use
   **Quit DockSpark** to stop it.
 - General settings can show or hide its menu bar and Dock icons. If both are
   hidden, reopen DockSpark from Applications or Launchpad.
 - Liquid Glass is available on macOS 26 or later and is off by default.
+- The gear button opens the settings window. In 0.5.2 it opens that window
+  instead of a blank page.
 - DockSpark follows the app language selected in macOS. Version 0.5.1 improves
-  contrast on light profile labels and corrects several translations.
+  contrast on light profile labels. Version 0.5.2 corrects additional
+  translations.
 - Anonymous usage analytics can be disabled in General settings.
   Local profile configuration has no cloud sync; this is separate from browser
   sync and from app analytics, updates, and license verification.
@@ -108,9 +113,11 @@ describe private browsing as anonymity or as another saved account profile.
 ## Free and Pro
 
 Free allows one enabled browser and up to three named profiles per browser.
-Built-in Private Browsing/Incognito entries do not count. Pro removes these
-browser and profile limits. Over-limit configurations are preserved; disable
-another item or activate Pro to make room rather than deleting browser data.
+Built-in Private Browsing/Incognito entries do not count. On 0.5.2, older
+Chromium profile folders are included in that named-profile count. Pro removes
+these browser and profile limits. Over-limit configurations are preserved;
+disable another item or activate Pro to make room rather than deleting browser
+data.
 
 Manage activation, refresh, or deactivation under **Settings > License**.
 These operations need internet access. A verified license can continue within

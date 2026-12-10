@@ -2,6 +2,13 @@
 
 All notable changes to DockSpark are documented in this file.
 
+## [0.5.2] - 2026-12-10
+
+- Fixed Settings so the gear button opens the settings window instead of a blank page.
+- Restored undo, redo, and standard text-editing shortcuts in text fields.
+- Improved Safari profile switching, license recovery after reconnecting, and Dock hover positioning.
+- Fixed Chromium profile binding and free-profile limits, including older profile folders. Corrected translations.
+
 ## [0.5.1] - 2026-11-08
 
 - Improved Dock hover responsiveness and popover dismissal across Dock positions.
@@ -300,6 +307,7 @@ All notable changes to DockSpark are documented in this file.
 - Notarized by Apple with a stapled ticket
 - Supports macOS 14.0 or later on Apple silicon and Intel Macs
 
+[0.5.2]: https://github.com/DockSpark/DockSpark/releases/tag/v0.5.2
 [0.5.1]: https://github.com/DockSpark/DockSpark/releases/tag/v0.5.1
 [0.5.0]: https://github.com/DockSpark/DockSpark/releases/tag/v0.5.0
 [0.4.0]: https://github.com/DockSpark/DockSpark/releases/tag/v0.4.0
